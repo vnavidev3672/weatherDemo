@@ -3,6 +3,7 @@
 > ✨ Bootstrapped with Create Snowpack App (CSA).
 
 ## Available Scripts
+## install node modules package  
 
 ### npm start
 
